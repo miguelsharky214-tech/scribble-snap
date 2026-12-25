@@ -8,4 +8,6 @@ A step-by-step learn-to-draw app for kids aged about 6 to 8. Kids follow one lin
 
 Everything is in `index.html`. There is nothing to install or build: open it in a browser, or turn on GitHub Pages for this repository.
 
-On a website, photos and progress stay in the visitor's own browser, and the voice is the one that comes with the device.
+On a website, photos and progress stay in the visitor's own browser.
+
+The teacher voice is recorded audio in `v/`, made with the open-source [Kokoro](https://github.com/hexgrad/kokoro) speech model (Apache 2.0).
