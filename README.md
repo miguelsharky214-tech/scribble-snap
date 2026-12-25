@@ -10,4 +10,4 @@ Everything is in `index.html`. There is nothing to install or build: open it in 
 
 On a website, photos and progress stay in the visitor's own browser.
 
-The teacher voice is recorded audio in `v2/`, made with the open-source [Kokoro](https://github.com/hexgrad/kokoro) speech model (Apache 2.0).
+The teacher voice is recorded audio in `v3/`, made with the open-source [Kokoro](https://github.com/hexgrad/kokoro) speech model (Apache 2.0).
